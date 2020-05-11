@@ -55,3 +55,13 @@
 <5/6 (수)>
 1. book.c메뉴부분 수정, main.c search항목 삭제
 2. manager.c manager.h search함수 주석처리
+
+<5/9 (토)>
+1. 개발자 회의 (완성 계획짜기)
+
+<5/10 (일)>
+1. search함수 중 Name찾는 함수, Price검색 함수 추가
+2. PR -> merge
+ 
+<5/11 (월)>
+1. 포크와 원격 저장소 담당 역할 바꾸기
