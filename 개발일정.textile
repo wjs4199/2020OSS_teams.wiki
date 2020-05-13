@@ -1,0 +1,61 @@
+[개발일정]
+
+<5/2 (토)>
+1. .gitignore 생성 → ignore대상 : 모든 object파일과 실행파일
+
+<5/3 (일)>
+1. book.h 파일 만들고 구조체 정의
+2. manager.c, manager.h 파일만들고 save함수 정의
+3. PR
+
+<5/4 (월)>
+1. PR 된 것→ merge
+2. manager.c, manager.h, main.c에 들어갈 나머지 함수들 구현
+3. PR
+4. book.h : CRUD함수 정의 + listBook, selectMenu함수 정의
+5. main.c 헤더 선언부분 수정
+
+<5/5 (화)>
+1. book.c 함수 구현
+2. main.c 오류수정
+3. Makefile 생성
+4. readBook함수 더 보기 좋게 수정
+5. PR
+
+<5/6 (수)>
+1. book.c메뉴부분 수정, main.c search항목 삭제
+2. manager.c manager.h search함수 주석처리
+
+<5/7 (목)>
+1. book.c, main.c search항목 다시 작성하고 주석처리
+
+<5/8 (금)>
+1. book.c main.c search 부분 주석 해제
+
+<5/9 (토)>
+1. 개발자 회의 (완성 계획짜기)
+2. main.c book.c book.h 주석으로 정보 추가
+
+<5/10 (일)>
+1. search함수 중 Name찾는 함수, Price검색 함수 추가
+2. PR → merge
+3. book.c 불필요한 내용 삭제
+
+<5/11 (월)>
+1. main.c menu 1 추가
+2. 포크와 원격 저장소 담당 역할 바꾸기
+
+<5/12 (화)>
+1. search 함수 중 별점 검색함수, 검색기능 총관리 함수 추가
+2. main.c menu 2,3,4 추가
+2. md파일 수정/ PR
+
+<5/13 (수)>
+1. md파일 수정
+2. manager.c 의 searchName 함수 수정
+3. book.h 수정
+4. PR/ 전체적인 프로그램 실행점검
+5. screenshots.md에 실행 캡쳐 사진 추가
+
+<5/14 (목)>
+1. md 파일 매끄럽게 수정 / PR ->merge
